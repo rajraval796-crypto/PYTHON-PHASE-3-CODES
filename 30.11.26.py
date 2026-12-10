@@ -1,4 +1,4 @@
-with open("namelist.txt", "r") as f:
+with open("namelist.txt","r") as f:
     names = f.readlines()
     # print(f"NUMBER OF LINES IN THE LIST IS: {len(names)}")
     f.seek(0)
