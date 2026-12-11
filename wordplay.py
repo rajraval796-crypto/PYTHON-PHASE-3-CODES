@@ -75,6 +75,7 @@ Stacks and Queues. Write a class SQ that defines a data structure that can behav
 7.	Create the object and call all methods of the SQ class.
 
 '''
+'''
 class Sq:
     def __init__(self,l):
         self.l=l
@@ -104,3 +105,8 @@ a.shift()
 a.unshift(60)
 a.push(70)
 a.remove()
+'''
+
+# Solution for Question 8
+# Write your code below
+    

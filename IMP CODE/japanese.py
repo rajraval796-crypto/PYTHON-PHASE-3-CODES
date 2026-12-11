@@ -10,15 +10,6 @@ with open("secretmessage.txt","r",encoding="utf-8") as f:
         if i.isupper():
             c+=1
     print(f"CAPTIAL LEETRS ARE:{c}")
-
-    # li=[",","'",".",";",":","\n"]
-    # for i in word:
-    #     if i.isalnum():
-    #         if  i in li:
-    #             pass
-
-    #     else:
-    #         print(i)
     al="ABCDEFHIGJKLMNOPQRSTUVWXYZ:;,.'# \n"
     for i in b.upper():
         if i not in al:
